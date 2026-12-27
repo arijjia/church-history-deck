@@ -1,0 +1,200 @@
+{
+ "schleiermacher": {
+  "file": "schleiermacher.jpg",
+  "name": "Portret_van_Friedrich_Ernst_Daniel_Schleiermacher_(cropped).jpg",
+  "lic": "CC0",
+  "artist": "Rijksmuseum"
+ },
+ "hus": {
+  "file": "hus.jpg",
+  "name": "Stimmer_Jan_Hus.jpg",
+  "lic": "Public domain",
+  "artist": "Christoph Murer 1587"
+ },
+ "leo1": {
+  "file": "leo1.png",
+  "name": "Herrera_mozo_San_León_magno_Lienzo._Óvalo._164_x_105_cm._Museo_del_Prado.png",
+  "lic": "Public domain",
+  "artist": "Francisco Herrera the Younger"
+ },
+ "benedict": {
+  "file": "benedict.jpg",
+  "name": "Memling,_Trittico_di_Benedetto_Portinari,_San_Benedetto.jpg",
+  "lic": "Public domain",
+  "artist": "Hans Memling"
+ },
+ "loyola": {
+  "file": "loyola.jpg",
+  "name": "Ignatius_Loyola.jpg",
+  "lic": "Public domain",
+  "artist": "AnonymousUnknown author"
+ },
+ "alexis": {
+  "file": "alexis.jpg",
+  "name": "Alexis_I_of_Russia_(1670-1680s,_GIM).jpg",
+  "lic": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ "pius9": {
+  "file": "pius9.jpg",
+  "name": "Pius_IX,_by_Adolphe_Braun,_1875.jpg",
+  "lic": "Public domain",
+  "artist": ""
+ },
+ "cromwell": {
+  "file": "cromwell.jpg",
+  "name": "Oliver_Cromwell_by_Samuel_Cooper.jpg",
+  "lic": "Public domain",
+  "artist": "After Samuel Cooper"
+ },
+ "bartholomew": {
+  "file": "bartholomew.jpg",
+  "name": "Патриарх_Варфоломей_(cropped).jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Υπουργείο Εξωτερικών"
+ },
+ "john23": {
+  "file": "john23.jpg",
+  "name": "Ioannes_XXIII,_by_De_Agostini,_1958–1963.jpg",
+  "lic": "Public domain",
+  "artist": "De Agostini Editore"
+ },
+ "moses": {
+  "file": "moses.jpg",
+  "name": "Rembrandt_Harmensz._van_Rijn_079.jpg",
+  "lic": "Public domain",
+  "artist": "Rembrandt"
+ },
+ "origen": {
+  "file": "origen.jpg",
+  "name": "Origen3.jpg",
+  "lic": "Public domain",
+  "artist": ""
+ },
+ "leo14": {
+  "file": "leo14.png",
+  "name": "Pope_Leo_XIV_3_(3x4_cropped).png",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Edgar Beltrán, The Pillar"
+ },
+ "calvin": {
+  "file": "calvin.png",
+  "name": "John_Calvin_Museum_Catharijneconvent_RMCC_s84_cropped.png",
+  "lic": "Public domain",
+  "artist": "Anonymous (France)Unknown author"
+ },
+ "nikon": {
+  "file": "nikon.jpg",
+  "name": "Nikon_by_Ivan_Bezmin_(1680s,_Kremlin_museum).jpg",
+  "lic": "Public domain",
+  "artist": "Bezmin, Ivan Artemyev"
+ },
+ "mullally": {
+  "file": "mullally.jpg",
+  "name": "Official_portrait_of_The_Lord_Bishop_of_London_(3x4_cropped).jpg",
+  "lic": "CC BY 3.0",
+  "artist": "Roger Harris"
+ },
+ "augustine": {
+  "file": "augustine.jpg",
+  "name": "Saint_Augustine_by_Philippe_de_Champaigne.jpg",
+  "lic": "Public domain",
+  "artist": "Philippe de Champaigne"
+ },
+ "justinian": {
+  "file": "justinian.jpg",
+  "name": "Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_(Ravenna).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Petar Milošević"
+ },
+ "constantine": {
+  "file": "constantine.jpg",
+  "name": "Constantine_I_the_Great.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Apaleutos25"
+ },
+ "zwingli": {
+  "file": "zwingli.jpg",
+  "name": "Ulrich-Zwingli-1.jpg",
+  "lic": "Public domain",
+  "artist": "Hans Asper"
+ },
+ "tikhon": {
+  "file": "tikhon.jpg",
+  "name": "Tikhon_of_Moscow.jpg",
+  "lic": "Public domain",
+  "artist": "Michael Goltz"
+ },
+ "luther": {
+  "file": "luther.jpg",
+  "name": "Lucas_Cranach_d.Ä._-_Martin_Luther,_1528_(Veste_Coburg).jpg",
+  "lic": "Public domain",
+  "artist": "Lucas Cranach the Elder"
+ },
+ "gregory1": {
+  "file": "gregory1.jpg",
+  "name": "Gregory_the_Great_with_the_Holy_Spirit.jpg",
+  "lic": "CC0",
+  "artist": "British Library"
+ },
+ "kirill": {
+  "file": "kirill.jpg",
+  "name": "Patriarch_Kirill_in_Baku_2025.jpg",
+  "lic": "CC BY 4.0",
+  "artist": "Press Service of the President of the Republic of Azerbaijan"
+ },
+ "francis": {
+  "file": "francis.jpg",
+  "name": "StFrancis_part.jpg",
+  "lic": "Public domain",
+  "artist": "Parzi"
+ },
+ "wesley": {
+  "file": "wesley.jpg",
+  "name": "John_Wesley_by_George_Romney.jpg",
+  "lic": "Public domain",
+  "artist": "After George Romney"
+ },
+ "barth": {
+  "file": "barth.jpg",
+  "name": "Karl_Barth_in_1956_(cropped).jpg",
+  "lic": "CC BY-SA 3.0 de",
+  "artist": "Lachmann, Hans"
+ },
+ "maimonides": {
+  "file": "maimonides.jpg",
+  "name": "Portrait_of_Moses_Maimonides_in_Thesaurus_antiquitatum_sacrarum.tif",
+  "lic": "Public domain",
+  "artist": "Blaisio Ugolino"
+ },
+ "aquinas": {
+  "file": "aquinas.jpg",
+  "name": "St-thomas-aquinasFXD.jpg",
+  "lic": "Public domain",
+  "artist": "Carlo Crivelli"
+ },
+ "henry8": {
+  "file": "henry8.jpg",
+  "name": "After_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg",
+  "lic": "Public domain",
+  "artist": "Workshop of Hans Holbein the Younger"
+ },
+ "irenaeus": {
+  "file": "irenaeus.jpg",
+  "name": "Saint_irenee_saint_irenee.jpg",
+  "lic": "Public domain",
+  "artist": "Lucien Bégule"
+ },
+ "gregory7": {
+  "file": "gregory7.jpg",
+  "name": "Exultet_Rolls_of_Southern_Italy,_detail_of_Pope_Gregory_VII.jpg",
+  "lic": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ "cranmer": {
+  "file": "cranmer.jpg",
+  "name": "Thomas_Cranmer_by_Gerlach_Flicke.jpg",
+  "lic": "Public domain",
+  "artist": "Gerlach Flicke"
+ }
+}
