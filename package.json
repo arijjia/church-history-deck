@@ -2,6 +2,7 @@
   "name": "church-history-deck",
   "version": "1.0.0",
   "private": true,
+  "license": "(MIT AND CC-BY-SA-4.0)",
   "description": "История христианской Церкви: презентация-микроучебник, собираемая из исходников",
   "scripts": {
     "maps": "node src/maps.js",
