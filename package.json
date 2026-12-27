@@ -1,0 +1,17 @@
+{
+  "name": "church-history-deck",
+  "version": "1.0.0",
+  "private": true,
+  "description": "История христианской Церкви: презентация-микроучебник, собираемая из исходников",
+  "scripts": {
+    "maps": "node src/maps.js",
+    "pics": "node src/mkpics.js",
+    "deck": "node src/build.js",
+    "build": "npm run maps && npm run pics && npm run deck"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "pptxgenjs": "^3.12.0",
+    "sharp": "^0.33.5"
+  }
+}
